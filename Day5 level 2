@@ -1,0 +1,54 @@
+# 1. Ages
+ages = [19, 22, 19, 24, 20, 25, 26, 24, 25, 24]
+
+ages.sort()
+print("Sorted:", ages)  # [19, 19, 20, 22, 24, 24, 24, 25, 25, 26]
+print("Min:", min(ages))  # 19
+print("Max:", max(ages))  # 26
+
+# Add min and max again
+ages.append(min(ages))
+ages.append(max(ages))
+ages.sort()
+print("After adding:", ages)
+
+# Median
+n = len(ages)  # 12
+median = (ages[n//2 - 1] + ages[n//2]) / 2
+print("Median:", median)  # 24.0
+
+# Average
+average = sum(ages) / len(ages)
+print("Average:", average)  # 23.0
+
+# Range
+range_age = max(ages) - min(ages)
+print("Range:", range_age)  # 7
+
+# Compare
+print("min - average:", abs(min(ages) - average))  # 4.0
+print("max - average:", abs(max(ages) - average))  # 3.0
+
+# 2. Countries - you need the countries list from the course
+# countries = [...]
+
+# Middle country(ies)
+# if len(countries) % 2 == 1:
+#     print(countries[len(countries)//2])
+# else:
+#     print(countries[len(countries)//2 - 1], countries[len(countries)//2])
+
+# Divide into two equal lists, first half gets one more if odd
+# mid = (len(countries) + 1) // 2
+# first_half = countries[:mid]
+# second_half = countries[mid:]
+# print(first_half)
+# print(second_half)
+
+# 3. Unpack
+countries_2 = ['China', 'Russia', 'USA', 'Finland', 'Sweden', 'Norway', 'Denmark']
+china, russia, usa, *scandic = countries_2
+print(china)  # China
+print(russia)  # Russia
+print(usa)  # USA
+print(scandic)  # ['Finland', 'Sweden', 'Norway', 'Denmark']
