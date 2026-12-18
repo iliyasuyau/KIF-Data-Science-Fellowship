@@ -1,0 +1,44 @@
+# ==================== Exercises: Level 1 ====================
+
+# 1. Create an empty tuple
+empty_tuple = ()
+# or
+empty_tuple = tuple()
+
+# 2. Create a tuple containing names of your sisters and your brothers
+sisters = ('Amina', 'Fatima', 'Zainab')
+brothers = ('Ibrahim', 'Yusuf', 'Omar')
+
+# 3. Join brothers and sisters tuples and assign it to siblings
+siblings = brothers + sisters
+print("Siblings:", siblings)
+
+# 4. How many siblings do you have?
+print("Number of siblings:", len(siblings))
+
+# 5. Modify the siblings tuple and add the name of your father and mother
+#    and assign it to family_members
+family_members = siblings + ('Abdul', 'Aisha')   # father, mother
+print("Family members:", family_members)
+
+
+# ==================== Exercises: Level 2 ====================
+
+# 1. Unpack siblings and parents from family_members
+*siblings_unpacked, father, mother = family_members
+print("Siblings unpacked:", siblings_unpacked)
+print("Father:", father)
+print("Mother:", mother)
+
+# 2. Create fruits, vegetables and animal products tuples.
+#    Join the three tuples and assign it to a variable called food_stuff_tp.
+fruits = ('banana', 'orange', 'mango', 'lemon')
+vegetables = ('Tomato', 'Potato', 'Cabbage', 'Onion', 'Carrot')
+animal_products = ('milk', 'meat', 'butter', 'egg', 'yoghurt')
+
+food_stuff_tp = fruits + vegetables + animal_products
+print("Food stuff (tuple):", food_stuff_tp)
+
+# 3. Change the food_stuff_tp tuple to a food_stuff_lt list
+food_stuff_lt = list(food_stuff_tp)
+print("Food stuff (list):", food_stutus
