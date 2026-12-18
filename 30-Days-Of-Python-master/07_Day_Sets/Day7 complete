@@ -1,0 +1,78 @@
+
+
+
+# ==================== Exercises: Level 1 ====================
+
+# 1. Find the length of the set it_companies
+print("Length of it_companies:", len(it_companies))
+
+# 2. Add 'Twitter' to it_companies
+it_companies.add('Twitter')
+print("After adding Twitter:", it_companies)
+
+# 3. Insert multiple IT companies at once to the set it_companies
+it_companies.update(['LinkedIn', 'Uber', 'Netflix'])
+print("After adding multiple companies:", it_companies)
+
+# 4. Remove one of the companies from the set it_companies
+it_companies.remove('Oracle')          # or .discard('Oracle')
+print("After removing Oracle:", it_companies)
+
+# 5. What is the difference between remove and discard?
+print("""
+Difference between remove() and discard():
+- remove(item)  → Raises KeyError if the item does NOT exist
+- discard(item) → Does nothing (no error) if the item does NOT exist
+""")
+
+
+# ==================== Exercises: Level 2 ====================
+
+# 1. Join A and B
+print("\nA union B:", A.union(B))          # or A | B
+
+# 2. Find A intersection B
+print("A intersection B:", A.intersection(B))   # or A & B
+
+# 3. Is A subset of B
+print("Is A subset of B?", A.issubset(B))
+
+# 4. Are A and B disjoint sets
+print("Are A and B disjoint?", A.isdisjoint(B))
+
+# 5. Join A with B and B with A
+print("A union B:", A.union(B))
+print("B union A:", B.union(A))            # same result (union is commutative)
+
+# 6. What is the symmetric difference between A and B
+print("Symmetric difference A Δ B:", A.symmetric_difference(B))  # or A ^ B
+
+# 7. Delete the sets completely
+del A
+del B
+# print(A)  → NameError
+
+
+# ==================== Exercises: Level 3 ====================
+
+# 1. Convert the ages to a set and compare the length of the list and the set
+ages_set = set(age)
+print("\nLength of age list :", len(age))
+print("Length of ages set :", len(ages_set))
+print("Which is bigger?", "List is bigger" if len(age) > len(ages_set) else "Set is bigger / same")
+
+# 2. Explain the difference between string, list, tuple and set
+print("""
+Differences:
+- string  : Ordered, immutable, allows duplicates, indexed
+- list    : Ordered, mutable, allows duplicates, indexed
+- tuple   : Ordered, immutable, allows duplicates, indexed
+- set     : Unordered, mutable, NO duplicates, not indexed
+""")
+
+# 3. How many unique words are in the sentence?
+sentence = "I am a teacher and I love to inspire and teach people."
+words = sentence.split()                 # split into list of words
+unique_words = set(words)                # convert to set → removes duplicates
+print("Unique words:", unique_words)
+print("Number of unique words:", len(unique_words))
